@@ -1,0 +1,1 @@
+### Script4Everyone - © 2020 José Manuel S. Licensed by GNU Public License
